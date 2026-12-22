@@ -1,5 +1,8 @@
 # Git course
+This is a complete git course
 
-# This is from BUg branched 
+# This is change from feature branch
+# This is feature 2.O
+# This is from Bug branch
 
 
